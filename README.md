@@ -138,4 +138,4 @@ If you discover a security vulnerability in Certmole, please follow the security
 
 ## License
 
-Certmole is licensed under the [MIT License](LICENSE).
+Certmole is licensed under the [GNU GPLv2 License](LICENSE).
